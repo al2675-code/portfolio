@@ -73,4 +73,4 @@ I used the table above to calculate a cross sectional area of 11.74 mm^2 without
 ## Final design drawing and engineering recommendations
 ![Final design]({{ "assets/images/bridge_final_des.png" | relative_url }}){: .inline-image-l"}
 
-In conclusion, I recommend a truss bridge with the dimensions and self weight above to support up to a 30kN pedestrian load. The cross-sectional area of 41mm^2 was chosen to minimize the material and weight of the bridge, with a FoS of 2.03 that almost matches the minimum of 2. Thus, for safety reasons, the area may be increased further.
+In conclusion, I recommend a truss bridge with the dimensions and self weight (~23kg) above to support up to a 30kN pedestrian load. The cross-sectional area of 41mm^2 was chosen to minimize the material and weight of the bridge, with a FoS of 2.03 that almost matches the minimum of 2. Thus, for safety reasons, the area may be increased further.
